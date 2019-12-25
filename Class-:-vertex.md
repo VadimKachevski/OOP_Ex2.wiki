@@ -2,11 +2,11 @@ This class will hold a vertex which is a node in the graph, implements node_data
 
 ***
 Each vertex has those set of parameters:  
-* key - the ID of the vertex.
-* location - the Location of the vertex, implemented with Point3D from class.
-* weight - holds a double which represent the weight of the vertex, useful in some algorithms.
-* metadata - hold a string value, useful for some algorithms.
-* tag - hold a integer value, useful for algorithms.
+* **key**- the ID of the vertex.
+* **location**- the Location of the vertex, implemented with Point3D from class.
+* **weight**- holds a double which represent the weight of the vertex, useful in some algorithms.
+* **metadata**- hold a string value, useful for some algorithms.
+* **tag**- hold a integer value, useful for algorithms.
 
 Vertex supports those constructors : 
 * **vertex()** - creates empty vertex without any parameters and every parameter is set to 0.
